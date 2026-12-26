@@ -14,7 +14,8 @@ Download [`cozy-craft-ui-free-v1.zip`](cozy-craft-ui-free-v1.zip) directly from 
 - **8 original icons** (`128×128` transparent PNG + editable SVG): sword, health potion, oak log, gold coin, heart, star, settings, backpack
 - **3 modular UI families** (PNG + SVG): parchment 9-slice panel, 3-state green button (`normal / hover / pressed`), wooden inventory slot + separate gold selection highlight
 - **`nine_slice.json`** exact source-pixel border coordinates + starter setup for Godot 4, Unity, and HTML5 CSS `border-image`
-- License: Free for personal prototypes, classroom work, and non-commercial Game Jams (`LICENSE_FREE.txt` inside ZIP)
+- **License: CC-BY-4.0** (free for personal **and commercial** games with attribution `Cozy Craft Free UI by ByteHarp` — see [`LICENSE`](LICENSE))
+- **Godot 4 Ready**: Drop `addons/cozy_craft_ui_free/` straight into your project (includes ready-to-use `cozy_panel_stylebox.tres` NinePatch/StyleBoxTexture)
 
 ---
 
