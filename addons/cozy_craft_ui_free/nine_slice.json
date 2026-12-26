@@ -1,0 +1,75 @@
+{
+  "unit": "pixels",
+  "origin": "top-left",
+  "components": {
+    "panel_parchment": [
+      "panel_parchment"
+    ],
+    "button_primary": [
+      "button_primary_normal",
+      "button_primary_hover",
+      "button_primary_pressed"
+    ],
+    "inventory": [
+      "inventory_slot",
+      "inventory_selected"
+    ]
+  },
+  "sprites": {
+    "panel_parchment": {
+      "component": "panel_parchment",
+      "width": 320,
+      "height": 224,
+      "left": 48,
+      "right": 48,
+      "top": 48,
+      "bottom": 54
+    },
+    "button_primary_normal": {
+      "component": "button_primary",
+      "width": 200,
+      "height": 68,
+      "left": 34,
+      "right": 34,
+      "top": 26,
+      "bottom": 28
+    },
+    "button_primary_hover": {
+      "component": "button_primary",
+      "width": 200,
+      "height": 68,
+      "left": 34,
+      "right": 34,
+      "top": 26,
+      "bottom": 28
+    },
+    "button_primary_pressed": {
+      "component": "button_primary",
+      "width": 200,
+      "height": 68,
+      "left": 34,
+      "right": 34,
+      "top": 26,
+      "bottom": 28
+    },
+    "inventory_slot": {
+      "component": "inventory",
+      "width": 96,
+      "height": 96,
+      "left": 25,
+      "right": 25,
+      "top": 28,
+      "bottom": 28
+    },
+    "inventory_selected": {
+      "component": "inventory",
+      "width": 96,
+      "height": 96,
+      "left": 25,
+      "right": 25,
+      "top": 28,
+      "bottom": 28,
+      "mode": "overlay on inventory_slot"
+    }
+  }
+}
